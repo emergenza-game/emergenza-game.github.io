@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Emergenza · Mondo 8 · EMERGENZA</title>
+<meta name="description" content="Il Gioco della Vita di Conway: due regole su una griglia, alianti e cannoni. Come l&#x27;ultimo mondo di EMERGENZA usa le vere regole e quale regola dei cristalli aggiunge.">
+<link rel="alternate" hreflang="en" href="../../../worlds/8-life/index.html">
+<link rel="alternate" hreflang="it" href="index.html">
+<link rel="alternate" hreflang="x-default" href="../../../worlds/8-life/index.html">
+<link rel="stylesheet" href="../../../assets/css/site.css">
+<script src="../../../assets/js/site.js" defer></script>
+<script src="../../../assets/js/demo-life.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto principale</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Navigazione principale" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Gioca</a></li>
+        <li><a href="../index.html">Mondi</a></li>
+        <li><a href="../../science/index.html">Scienza</a></li>
+        <li><a href="../../teachers/index.html">Docenti</a></li>
+        <li><a href="../../families/index.html">Famiglie</a></li>
+        <li><a href="../../about/index.html">Progetto</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Lingua">
+      <a href="../../../worlds/8-life/index.html" hreflang="en" lang="en" aria-label="Read this page in English" data-lang-switch>English</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Percorso">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Mondi</a></li>
+        <li><span aria-current="page">Mondo 8 · Emergenza</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Emergenza</h1>
+      <p class="subline"><em>Qui «emergenza» ha il significato scientifico: qualcosa che emerge</em></p>
+      <p class="world-line">Mondo 8 · Il Regno dell'Ordinatore</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../../assets/img/notebook/notebook-8.webp" width="720" height="405" decoding="async" alt="Gruppi di quadratini colorati e luminosi, cioè pattern del Gioco della Vita, si spargono su un cielo scuro sopra una fila di gocce color ambra. Un piccolo personaggio giallo viaggia su una piattaforma sospesa."></div>
+      <figcaption>Scena del gioco, dal Quaderno dello scienziato.</figcaption>
+    </figure>
+    <div class="notice" id="flashing-notice">
+      <p><strong>Luci lampeggianti.</strong> Questo mondo contiene effetti di luce lampeggianti. L'impostazione per ridurre il movimento li attenua solo in parte e non sono stati valutati formalmente per la fotosensibilità. <a href="../../play/index.html#flashing">Leggi l'avviso completo nella pagina Gioca</a>.</p>
+    </div>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">In questa pagina</h2>
+      <ul>
+        <li><a href="#predict">Prima di giocare: prova a prevedere</a></li>
+        <li><a href="#level-1">In una frase</a></li>
+        <li><a href="#level-2">In un minuto</a></li>
+        <li><a href="#level-3">Per saperne di più</a></li>
+        <li><a href="#simplifies">Come semplifica il gioco</a></li>
+        <li><a href="#misconception">Un'idea sbagliata diffusa</a></li>
+        <li><a href="#in-game">Che cosa fai nel gioco</a></li>
+        <li><a href="#talk">Parliamone</a></li>
+        <li><a href="#unplugged">Prova lontano dallo schermo</a></li>
+        <li><a href="#demo">Prova: il Gioco della Vita, passo dopo passo</a></li>
+        <li><a href="#sources">Fonti</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Prima di giocare: prova a prevedere</h2>
+      <p class="predict">Su una griglia di quadretti, le cellule vivono o muoiono seguendo solo due regole semplici. Ti aspetti forme noiose e ripetitive, o sorprese?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In una frase</h2>
+      <p class="l1">Una griglia con due regole semplici produce alianti, cannoni e disegni difficili da prevedere.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In un minuto</h2>
+      <p>Le due regole sono: una cellula vuota con esattamente tre vicine vive prende vita (nascita); una cellula viva con due o tre vicine vive sopravvive. Tutte le altre, al passo successivo, restano o diventano vuote. John Conway inventò questo «Gioco della Vita» nel 1970, e la rubrica di Martin Gardner lo rese famoso. Più avanti quello stesso anno, Bill Gosper trovò il primo «cannone di alianti», un pattern che continua a produrre alianti.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Per saperne di più</h2>
+      <p>Il Gioco della Vita è un automa cellulare: ogni cellula guarda solo le sue otto vicine, eppure compaiono strutture che si muovono, si ripetono ed esplodono. Per questo è un esempio molto chiaro di emergenza. Alcuni piccoli pattern, i matusalemme, cambiano per moltissimo tempo prima di stabilizzarsi; per sapere come andrà a finire, spesso bisogna semplicemente farli evolvere.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">Come semplifica il gioco</h2>
+      <p>Il gioco usa le vere regole della Vita, dette B3/S23, ma su una griglia finita. I bordi cambiano ciò che succede rispetto alla griglia infinita di Conway. Il gioco aggiunge uno strato di «tipi» di cellula che non fa parte delle regole di Conway: il cristallo accanto a una nascita diventa vita colorata, e gli alianti di «cristallo» ostile pungono. I Cristallizzatori che ricostruiscono i muri e il nucleo dell'Ordinatore sono invenzioni di gioco.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">Un'idea sbagliata diffusa</h2>
+      <p>«Cristalli e contagio fanno parte del Gioco della Vita.» No, sono una regola del gioco. E: «Una griglia finita si comporta come il gioco infinito.» Non sempre.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">Che cosa fai nel gioco</h2>
+      <p>Sali su un Seminatore, scegli con <kbd>Z</kbd> uno dei pattern raccolti nei mondi precedenti e lancialo con <kbd>X</kbd>; un'anteprima mostra dove nasce e dove va. Alianti e astronavi viaggiano, i cannoni continuano a sparare alianti, i matusalemme crescono in modi difficili da prevedere, e gli «scudi» immobili trasformano il cristallo ostile in vita. I muri di blocchi perfettamente ordinati crollano a catena quando vengono colpiti. Se non hai pattern, Orso ti dà un aliante.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../../assets/img/game/game-w8-it.webp" width="960" height="540" loading="lazy" decoding="async" alt="Mondo 8 · Il Regno dell’Ordinatore. In alto a sinistra gli obiettivi: Supera i muri di cristallo (0 su 3), Riporta la vita nel nucleo dell’Ordinatore, Porta la rete fino all’Anello, Entra nell’Anello della Catena. A destra un’alta colonna di blocchi quadrati di cristallo chiaro, accanto a un robot bianco a forma di rombo. Un banner di dialogo sbiadito in alto spiega le regole del Gioco della Vita. Un pannello in basso a sinistra indica generazione 1 · B3/S23 · vive 120 · vita contro ordine, sullo schermo."></div>
+        <figcaption>Schermata del gioco: Mondo 8, versione italiana, acquisita il 7 dicembre 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Gioca il Mondo 8</a></p>
+      <p class="muted">Nella pagina Gioca trovi il pulsante per avviare il gioco, i comandi e gli avvisi di sicurezza. Nel gioco premi <em>Salta l'introduzione</em>, poi scegli <em>Mondo 8</em> nell'ultima pagina dell'introduzione: non serve aver finito i mondi precedenti. Per tornare qui usa il pulsante Indietro del browser.</p>
+      <p class="muted">Per i docenti: <a href="../../teachers/index.html#sheet">scheda di osservazione</a> e <a href="../../teachers/index.html#objectives">obiettivi proposti</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Parliamone</h2>
+      <ol>
+        <li>Bastavano le due regole di Conway per tutto quello che hai visto? Quali cose venivano da una regola in più del gioco?</li>
+        <li>Che cosa significa per te, adesso, «emergenza» nel senso del gioco, cioè quando tante parti semplici insieme fanno qualcosa di nuovo? È diverso da un'emergenza come un incidente?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Prova lontano dallo schermo</h2>
+      <p>Su carta a quadretti, o su una scacchiera con dei bottoni, disegna un aliante di cinque cellule. Applica le due regole a mano per quattro generazioni. Dove è finito l'aliante?</p>
+      <p>Controlla le generazioni disegnate a mano con la <a href="#demo">demo qui sotto</a>: scegli Aliante e premi Un passo.</p>
+      <p class="muted">Attività suggerita, non ancora sperimentata con gruppi.</p>
+      <p><strong>Sicurezza:</strong> Nessuna precauzione particolare; con i più piccoli usa bottoni grandi o monete, non oggetti minuscoli.</p>
+    </section>
+    <section class="level" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Prova: il Gioco della Vita, passo dopo passo</h2>
+      <figure class="demo" data-demo="life" data-msg-result="Generazione {g}: {n} cellule vive." data-msg-canvas="Griglia del Gioco della Vita, 24 per 24 caselle. {state}" data-msg-seed="Pattern casuale n. {s}" data-msg-play="Avvia simulazione" data-msg-pause="Pausa">
+        <figcaption>
+          <p class="demo-label">Una demo semplificata realizzata per questo sito: non fa parte del gioco.</p>
+          <p>Questa griglia 24 × 24 segue le due regole descritte sopra (B3/S23). Scegli un pattern, poi premi Un passo per applicare le regole una volta, oppure Avvia simulazione per applicarle di continuo, al massimo due volte al secondo.</p>
+        </figcaption>
+        <p class="demo-fallback" data-demo-fallback>Questa demo richiede JavaScript. Il testo qui sopra spiega la stessa idea.</p>
+        <div class="demo-ui" data-demo-ui hidden>
+          <div class="demo-controls">
+            <div class="demo-field">
+              <label for="life-pattern">Pattern</label>
+              <select id="life-pattern"><option value="glider">Aliante</option><option value="blinker">Lampeggiatore</option><option value="block">Blocco</option><option value="random">Casuale</option></select>
+            </div>
+            <button type="button" class="button button--secondary" data-act="step">Un passo</button>
+            <button type="button" class="button" data-act="play">Avvia simulazione</button>
+            <button type="button" class="button button--secondary" data-act="reset">Ricomincia</button>
+          </div>
+          <canvas id="life-canvas" width="384" height="384" role="img" aria-label="Griglia del Gioco della Vita, 24 per 24 caselle."></canvas>
+          <ul class="demo-legend"><li><span class="swatch sw-live"></span>Cellula viva</li><li><span class="swatch sw-dead"></span>Cellula vuota</li></ul>
+          <p class="demo-seed" data-seed hidden></p>
+          <p class="demo-result" data-result aria-live="polite"></p>
+          <p class="muted">In questa demo ciò che esce da un bordo rientra dal bordo opposto; la griglia del gioco è finita e aggiunge una regola dei cristalli che non fa parte del Gioco della Vita di Conway.</p>
+        </div>
+      </figure>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Fonti</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-23">Gardner 1970</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="Pagine dei mondi">
+      <a href="../7-patterns/index.html" rel="prev"><span>Mondo precedente</span>Mondo 7 · Reazione-diffusione</a>
+      <a href="../index.html"><span>Mondi</span>Tutti i mondi</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Piè di pagina">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">Bibliografia</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibilità</a></li>
+      </ul>
+    </nav>
+    <p><strong>Stato:</strong> EMERGENZA v2.1 è un gioco completo, non ancora provato con giocatori.</p>
+    <p><strong>Autori:</strong> Manlio De Domenico e Gabriel De Domenico.</p>
+    <p><strong>Licenza:</strong> © 2026 Manlio De Domenico e Gabriel De Domenico. Tutti i diritti riservati su nome, codice e idea di EMERGENZA. Il gioco e questi materiali sono liberi da usare, anche a scuola, per scopi non commerciali.</p>
+    <p>Questo sito non usa cookie né strumenti di statistica o di tracciamento.</p>
+  </div>
+</footer>
+</body>
+</html>

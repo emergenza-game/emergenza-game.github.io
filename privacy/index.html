@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy · EMERGENZA</title>
+<meta name="description" content="What this site and the game store, what stays on your device and how to delete it, in plain words.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="it" href="../it/privacy/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Main navigation" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../play/index.html">Play</a></li>
+        <li><a href="../worlds/index.html">Worlds</a></li>
+        <li><a href="../science/index.html">Science</a></li>
+        <li><a href="../teachers/index.html">Teachers</a></li>
+        <li><a href="../families/index.html">Families</a></li>
+        <li><a href="../about/index.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../it/privacy/index.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano" data-lang-switch>Italiano</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <div class="page-head">
+      <h1>Privacy</h1>
+      <p class="lead">This page explains in plain words what happens to data when you visit this site and play the game. It is a description, not a legal guarantee or a certification of compliance.</p>
+      <div class="notice" id="in-short">
+        <p><strong>In short:</strong> this project collects and stores no personal data. No cookies, no tracking. The game keeps your progress only in this browser, on this device, and never sends it. You can delete it at any time.</p>
+      </div>
+    </div>
+    <section class="section" id="responsible" aria-labelledby="responsible-title">
+      <h2 id="responsible-title">Who is responsible</h2>
+      <p>Responsible for this website and contact: Manlio De Domenico, <a href="mailto:manlio.dedomenico@unipd.it">manlio.dedomenico@unipd.it</a>.</p>
+    </section>
+    <section class="section" id="collects" aria-labelledby="collects-title">
+      <h2 id="collects-title">What this website collects</h2>
+      <p>Nothing. The project collects and stores no personal data. No forms, no accounts. No cookies, analytics, advertising or tracking, and no external fonts or third-party services embedded in the pages. Links to references open other websites, which have their own policies.</p>
+    </section>
+    <section class="section" id="logs" aria-labelledby="logs-title">
+      <h2 id="logs-title">Hosting</h2>
+      <p>The website is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes, under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The authors do not receive or store these logs.</p>
+    </section>
+    <section class="section" id="game-storage" aria-labelledby="game-storage-title">
+      <h2 id="game-storage-title">What the game stores on your device</h2>
+      <p>The game saves its progress in your browser's local storage (localStorage), on this device only. These are not cookies. Nothing is sent: the game has no online leaderboard, and the website copy of the game tells the browser not to let the game send or fetch data over the network (it still loads its own files from this site).</p>
+      <div class="table-wrap" role="region" aria-labelledby="storage-caption" tabindex="0">
+        <table>
+          <caption id="storage-caption">What the game stores in this browser (each name starts with emergenza-)</caption>
+          <thead><tr><th scope="col">Kind</th><th scope="col">What it is</th><th scope="col">Stored items</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Progress</th><td>worlds unlocked, collected patterns, best times, the "ghost" path of your best run</td><td><code>unlocked, patterns, best-w&lt;N&gt;, ghost-&lt;n|e&gt;&lt;N&gt;</code></td></tr>
+            <tr><th scope="row">Settings</th><td>language, mode, scientist panels, ghost</td><td><code>lang, mode, expert, ghostmode</code></td></tr>
+            <tr><th scope="row">Records</th><td>statistics, medals, Notebook pages and Lab models seen</td><td><code>stats</code></td></tr>
+            <tr><th scope="row">Player</th><td>a game name (random, or typed) and a 12-character recovery code, which has no use without an online leaderboard</td><td><code>player</code></td></tr>
+            <tr><th scope="row">Leaderboard setting</th><td>whether "Take part in the online leaderboard" is ticked; if it is, up to 20 finished runs wait in a queue that is never sent</td><td><code>online, queue</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="section" id="set-by-site" aria-labelledby="set-by-site-title">
+      <h2 id="set-by-site-title">Set by this website</h2>
+      <p>When you press <strong>Start the game</strong> on the Play page, this site sets the game language to English, but only if no game language has been set on this device before. (The Italian pages set it to Italian.)</p>
+    </section>
+    <section class="section" id="leaderboard" aria-labelledby="leaderboard-title">
+      <h2 id="leaderboard-title">No online leaderboard</h2>
+      <p>The game has no online leaderboard. Its Leaderboard tab (in Records) says that the online leaderboard isn't connected and shows your personal best. The setting "Take part in the online leaderboard" exists in the game but has no effect, because no server is connected. The game's note next to this setting describes what would be sent, and the recovery code note mentions other devices: neither applies, because nothing is sent. For the same reason the ghost option ‘everyone’s record’ shows no one else's run (only the player's own best, if there is one), and entering a recovery code restores nothing.</p>
+      <p>Game names stay on the device. On a shared computer the next person using the same browser can see the name, so don't type a real one.</p>
+    </section>
+    <section class="section" id="deleting" aria-labelledby="deleting-title">
+      <h2 id="deleting-title">Deleting data</h2>
+      <p>In the game, Records › Settings › <strong>Delete my data</strong> removes the game's statistics, records and medals (including which Notebook pages and Lab models have been seen), the game name and recovery code, any finished runs waiting in the queue, and the ghost replays. It keeps unlocked worlds, collected patterns, the best time for each world, and the language, mode, scientist-panel, leaderboard and ghost settings. Nothing is sent anywhere. The game's own note also mentions the online leaderboard; since there is none, only the data in this browser are deleted. To remove everything, clear this site's data in your browser settings.</p>
+      <p>On shared computers, erase the data at the end of each session.</p>
+    </section>
+    <section class="section" id="children" aria-labelledby="children-title">
+      <h2 id="children-title">Children</h2>
+      <p>The site asks for no personal information, and the game does not ask for anyone's age. The game suggests a random name; please don't use a real one.</p>
+    </section>
+    <section class="section" id="changes" aria-labelledby="changes-title">
+      <h2 id="changes-title">Changes</h2>
+      <p>If anything changes, this page will be updated.</p>
+      <p>Last updated: 8 December 2026.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-list">
+        <li><a href="../references/index.html">References</a></li>
+        <li><a href="index.html" aria-current="page">Privacy</a></li>
+        <li><a href="../accessibility/index.html">Accessibility</a></li>
+      </ul>
+    </nav>
+    <p><strong>Status:</strong> EMERGENZA v2.1 is a complete game. It has not yet been tested with players.</p>
+    <p><strong>Authors:</strong> Manlio De Domenico and Gabriel De Domenico.</p>
+    <p><strong>Licence:</strong> © 2026 Manlio De Domenico and Gabriel De Domenico. All rights reserved on the name, code and idea of EMERGENZA. The game and these materials are free to use, including in schools, for non-commercial purposes.</p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

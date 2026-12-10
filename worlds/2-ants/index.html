@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Stigmergy · World 2 · EMERGENZA</title>
+<meta name="description" content="How ant colonies find short routes with no leader, and why EMERGENZA&#x27;s ants take a computed shortest path rather than following pheromone trails.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="it" href="../../it/worlds/2-ants/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Main navigation" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Play</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><a href="../../science/index.html">Science</a></li>
+        <li><a href="../../teachers/index.html">Teachers</a></li>
+        <li><a href="../../families/index.html">Families</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../../it/worlds/2-ants/index.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano" data-lang-switch>Italiano</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><span aria-current="page">World 2 · Stigmergy</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Stigmergy</h1>
+      <p class="world-line">World 2 · The Anthill</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../assets/img/notebook/notebook-2.webp" width="720" height="405" decoding="async" alt="Tiny ants walk along a glowing golden strand stretched across a dark underground cavern, towards a dome-shaped anthill. A small yellow character stands below among amber drops."></div>
+      <figcaption>In-game scene from the game's Scientist's Notebook.</figcaption>
+    </figure>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">On this page</h2>
+      <ul>
+        <li><a href="#predict">Before you play: a question to predict</a></li>
+        <li><a href="#level-1">In one sentence</a></li>
+        <li><a href="#level-2">In one minute</a></li>
+        <li><a href="#level-3">Go deeper</a></li>
+        <li><a href="#simplifies">How the game simplifies</a></li>
+        <li><a href="#misconception">A common misconception</a></li>
+        <li><a href="#in-game">What you do in the game</a></li>
+        <li><a href="#talk">Talk about it</a></li>
+        <li><a href="#unplugged">Try it away from the screen</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Before you play: a question to predict</h2>
+      <p class="predict">Two paths lead from a nest to some food, one short and one long. No ant has a map. Which path do you think most ants will end up using, and how could they "agree"?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In one sentence</h2>
+      <p class="l1">Ants find short routes with no leader by following trails they leave for each other.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In one minute</h2>
+      <p>An ant that finds food lays a chemical scent, called pheromone, on its way home. Other ants tend to follow stronger trails. Ants on a shorter route get back sooner, so that route is reinforced more often. Communicating through marks left in the environment is called stigmergy. In experiments with a two-branch bridge, most Argentine ants ended up using the shorter branch.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Go deeper</h2>
+      <p>Real route choice is a matter of probability: each ant is only more likely to follow a stronger trail. A colony can keep using a longer route if it found that route first and the shorter one appeared later.</p>
+      <p>These experiments inspired "ant colony optimisation" computer algorithms in the early 1990s.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">How the game simplifies</h2>
+      <p>In the game, the ants always take the shortest path through the network you built. The code computes that path directly, so every ant gets the same answer.</p>
+      <p>Pheromone trails and stigmergy are not simulated: the idea is told in the Scientist's Notebook after the world. The "fake pheromone" cloud that confuses ants is a game device, as are the scissors and the "free ride" on loaded ants.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">A common misconception</h2>
+      <p>"Each ant knows the best route." No ant has the map; the short route emerges from many ants reinforcing trails. In the game, the route is computed for them, which is not how real ants decide.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">What you do in the game</h2>
+      <p>You grow your physarum network as in World 1, with the anthill as the new nucleus. Connect a food store to the nest and ants come out, walking along your strands and carrying crumbs home. Change the network and they re-route; a counter tracks the crumbs (160 to win). Fake-pheromone clouds and strand-cutting scissors get in the way, and the Rationer guards the biggest store.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../assets/img/game/game-w2-en.webp" width="960" height="540" loading="lazy" decoding="async" alt="World 2 · The Anthill. Goals listed at top left: Fill the nest (0 of 160), Defeat the Rationer, Go through the Chain Ring. A bar at top right reads Food in the nest, 0 of 160. Rows of amber drops lie on two levels of dark earth, with two white robots and a pile of food grains inside a dashed circle at the lower right."></div>
+        <figcaption>Screenshot of the game: World 2, English version, captured on 7 December 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Play World 2</a></p>
+      <p class="muted">The Play page has the start button, the controls and the safety notes. In the game, press <em>Skip intro</em>, then choose <em>World 2</em> on the last page of the introduction; you don't need to finish the earlier worlds first. To come back here, use your browser's Back button.</p>
+      <p class="muted">For teachers: <a href="../../teachers/index.html#sheet">observation sheet</a> and <a href="../../teachers/index.html#objectives">proposed objectives</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Talk about it</h2>
+      <ol>
+        <li>In the game the computer chose the ants' path. How do real ants, with no map, end up on a short one?</li>
+        <li>Game ants always took the shortest path: do real ants?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Try it away from the screen</h2>
+      <p>With an adult, put a few grains of sugar or a biscuit crumb on a stone near an ant nest. Come back after a while (it may take 15 minutes or more) and look for a line of ants. Then use a stick to move the stone a little, keeping away from the nest, and watch what the ants do.</p>
+      <p>Classroom version: draw a short and a long path to "food". Each "ant" picks a path by drawing a token from a cup: one token per path to start. Each trip adds a token for that path, and short-path trips take one turn while long-path trips take two. After 20 turns, which path has more tokens?</p>
+      <p class="muted">Suggested activity, not tested with groups.</p>
+      <p><strong>Safety:</strong> Optional, best done outdoors, in a garden or park, with adult supervision. Look, don't touch: some ants bite or sting, so take extra care if anyone is allergic to insect stings. Leave the nest itself undisturbed.</p>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-4">Goss et al. 1989</a></li>
+        <li><a href="../../references/index.html#ref-5">Dorigo 1992</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="World pages">
+      <a href="../1-network/index.html" rel="prev"><span>Previous world</span>World 1 · Network</a>
+      <a href="../index.html"><span>Worlds</span>All worlds</a>
+      <a href="../3-flock/index.html" rel="next"><span>Next world</span>World 3 · Self-organisation</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">References</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibility</a></li>
+      </ul>
+    </nav>
+    <p><strong>Status:</strong> EMERGENZA v2.1 is a complete game. It has not yet been tested with players.</p>
+    <p><strong>Authors:</strong> Manlio De Domenico and Gabriel De Domenico.</p>
+    <p><strong>Licence:</strong> © 2026 Manlio De Domenico and Gabriel De Domenico. All rights reserved on the name, code and idea of EMERGENZA. The game and these materials are free to use, including in schools, for non-commercial purposes.</p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

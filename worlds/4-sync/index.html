@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Synchronisation · World 4 · EMERGENZA</title>
+<meta name="description" content="How fireflies and clapping audiences fall into step with no conductor, the Kuramoto model behind EMERGENZA&#x27;s swamp, and how the game simplifies it.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="it" href="../../it/worlds/4-sync/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Main navigation" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Play</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><a href="../../science/index.html">Science</a></li>
+        <li><a href="../../teachers/index.html">Teachers</a></li>
+        <li><a href="../../families/index.html">Families</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../../it/worlds/4-sync/index.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano" data-lang-switch>Italiano</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><span aria-current="page">World 4 · Synchronisation</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Synchronisation</h1>
+      <p class="world-line">World 4 · The Firefly Swamp</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../assets/img/notebook/notebook-4.webp" width="720" height="405" decoding="async" alt="At night over dark water, a cloud of pale green fireflies hovers above a bridge of glowing green tiles. A street lamp stands on the left bank."></div>
+      <figcaption>In-game scene from the game's Scientist's Notebook.</figcaption>
+    </figure>
+    <div class="notice" id="flashing-notice">
+      <p><strong>Flashing lights.</strong> This world contains flashing light effects. Reduced-motion settings only partly reduce them, and they have not been formally assessed for photosensitivity. <a href="../../play/index.html#flashing">Read the full notice on the Play page</a>.</p>
+    </div>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">On this page</h2>
+      <ul>
+        <li><a href="#predict">Before you play: a question to predict</a></li>
+        <li><a href="#level-1">In one sentence</a></li>
+        <li><a href="#level-2">In one minute</a></li>
+        <li><a href="#level-3">Go deeper</a></li>
+        <li><a href="#simplifies">How the game simplifies</a></li>
+        <li><a href="#misconception">A common misconception</a></li>
+        <li><a href="#in-game">What you do in the game</a></li>
+        <li><a href="#talk">Talk about it</a></li>
+        <li><a href="#unplugged">Try it away from the screen</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Before you play: a question to predict</h2>
+      <p class="predict">Each firefly flashes at its own pace. If they can see each other better, will their flashing stay messy, slowly improve, or start to fall into step at some point?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In one sentence</h2>
+      <p class="l1">Many rhythms can fall into step on their own when they influence each other strongly enough.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In one minute</h2>
+      <p>In Yoshiki Kuramoto's model, each oscillator (anything with a rhythm) has its own natural pace but is nudged towards the others. If the nudging, called the coupling, is weak, the rhythms stay scattered. Above a critical strength, a synchronised group starts to form, and it grows as the coupling gets stronger. Applause that turns rhythmic is a familiar example.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Go deeper</h2>
+      <p>Kuramoto wrote a simple model in which this threshold can be calculated. Real fireflies flash in short pulses, so they are better described as "pulse-coupled" oscillators.</p>
+      <p>Synchronous fireflies are found, for example, in South-East Asian mangroves and in the Great Smoky Mountains in the United States.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">How the game simplifies</h2>
+      <p>Each swarm uses the Kuramoto model, with every firefly coupled to the whole swarm. The game's panel shows a critical value Kc ≈ 1.6 σ: the value expected for a very large group whose natural rhythms follow a bell curve with spread σ. With 16 fireflies per swarm it is a guide, not an exact line. A swarm counts as synchronised when its synchrony r stays high for a moment. Street lamps lower K; Jammers raise σ and jostle the rhythms. These are game metaphors: the real effects of artificial light on fireflies are more complicated.</p>
+      <p>Side systems: doors driven by a Rössler "chemical lantern" and a green virus that mutates.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">A common misconception</h2>
+      <p>"Synchrony needs a conductor," or "any influence is enough." There is no conductor, and below a critical coupling the rhythms stay out of step. The Metronome boss, which imposes a beat, works by a different mechanism from the one this model shows.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">What you do in the game</h2>
+      <p>Switch off the Orderer's street lamps, which stop fireflies seeing each other, and the Jammers, which scramble their rhythms. Near a swarm, flash Spora (<kbd>Z</kbd>) in time to help. When a swarm syncs, the bridge of light tiles below it lights up all at once and you can cross. Connect five swarms to the network so they flash together, then get past the Metronome. Optional panels show K, Kc and the swarm's synchrony, r.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../assets/img/game/game-w4-en.webp" width="960" height="540" loading="lazy" decoding="async" alt="World 4 · The Firefly Swamp. Goals listed at top left: Synchronise the swarms (0 of 5), Connect the swarms to the network (0 of 5), Stop the Metronome, Go through the Chain Ring. A dialogue banner at the top describes fireflies that tune in to each other with no conductor. Beyond a street lamp, faint green firefly lights hover over the water, above a row of small green markers. A panel at bottom left reads swarm r 0.24 · K 0.3 &lt; Kc 1.0 · R 0.00."></div>
+        <figcaption>Screenshot of the game: World 4, English version, captured on 7 December 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Play World 4</a></p>
+      <p class="muted">The Play page has the start button, the controls and the safety notes. In the game, press <em>Skip intro</em>, then choose <em>World 4</em> on the last page of the introduction; you don't need to finish the earlier worlds first. To come back here, use your browser's Back button.</p>
+      <p class="muted">For teachers: <a href="../../teachers/index.html#sheet">observation sheet</a> and <a href="../../teachers/index.html#objectives">proposed objectives</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Talk about it</h2>
+      <ol>
+        <li>What did the fireflies need in order to flash together?</li>
+        <li>Where in your life do things fall into the same rhythm?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Try it away from the screen</h2>
+      <p>In a group, everyone starts clapping at their own pace. Listen: after a while, does the applause sometimes become rhythmic on its own? Then try clapping very softly while facing away from each other, so you hear each other less.</p>
+      <p class="muted">Suggested activity, not tested with groups.</p>
+      <p><strong>Safety:</strong> It gets loud. Keep it short and let anyone who finds noise uncomfortable cover their ears or join as a listener.</p>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-8">Kuramoto 1975</a></li>
+        <li><a href="../../references/index.html#ref-9">Mirollo &amp; Strogatz 1990</a></li>
+        <li><a href="../../references/index.html#ref-10">Néda et al. 2000</a></li>
+        <li><a href="../../references/index.html#ref-25">Rössler 1976</a></li>
+        <li><a href="../../references/index.html#web-2">US National Park Service (Great Smoky Mountains)</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="World pages">
+      <a href="../3-flock/index.html" rel="prev"><span>Previous world</span>World 3 · Self-organisation</a>
+      <a href="../index.html"><span>Worlds</span>All worlds</a>
+      <a href="../5-threshold/index.html" rel="next"><span>Next world</span>World 5 · Threshold</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">References</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibility</a></li>
+      </ul>
+    </nav>
+    <p><strong>Status:</strong> EMERGENZA v2.1 is a complete game. It has not yet been tested with players.</p>
+    <p><strong>Authors:</strong> Manlio De Domenico and Gabriel De Domenico.</p>
+    <p><strong>Licence:</strong> © 2026 Manlio De Domenico and Gabriel De Domenico. All rights reserved on the name, code and idea of EMERGENZA. The game and these materials are free to use, including in schools, for non-commercial purposes.</p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

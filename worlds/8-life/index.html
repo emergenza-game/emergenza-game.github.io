@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Emergence · World 8 · EMERGENZA</title>
+<meta name="description" content="Conway&#x27;s Game of Life: two rules on a grid, gliders and guns. How EMERGENZA&#x27;s final world uses real Life rules, and the extra crystal rule it adds.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="it" href="../../it/worlds/8-life/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/demo-life.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Main navigation" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Play</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><a href="../../science/index.html">Science</a></li>
+        <li><a href="../../teachers/index.html">Teachers</a></li>
+        <li><a href="../../families/index.html">Families</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../../it/worlds/8-life/index.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano" data-lang-switch>Italiano</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><span aria-current="page">World 8 · Emergence</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Emergence</h1>
+      <p class="world-line">World 8 · The Orderer's Realm</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../assets/img/notebook/notebook-8.webp" width="720" height="405" decoding="async" alt="Clusters of glowing coloured squares — Game of Life patterns — spread across a dark sky above a row of amber drops. A small yellow character rides a floating platform among them."></div>
+      <figcaption>In-game scene from the game's Scientist's Notebook.</figcaption>
+    </figure>
+    <div class="notice" id="flashing-notice">
+      <p><strong>Flashing lights.</strong> This world contains flashing light effects. Reduced-motion settings only partly reduce them, and they have not been formally assessed for photosensitivity. <a href="../../play/index.html#flashing">Read the full notice on the Play page</a>.</p>
+    </div>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">On this page</h2>
+      <ul>
+        <li><a href="#predict">Before you play: a question to predict</a></li>
+        <li><a href="#level-1">In one sentence</a></li>
+        <li><a href="#level-2">In one minute</a></li>
+        <li><a href="#level-3">Go deeper</a></li>
+        <li><a href="#simplifies">How the game simplifies</a></li>
+        <li><a href="#misconception">A common misconception</a></li>
+        <li><a href="#in-game">What you do in the game</a></li>
+        <li><a href="#talk">Talk about it</a></li>
+        <li><a href="#unplugged">Try it away from the screen</a></li>
+        <li><a href="#demo">Try it: the Game of Life, step by step</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Before you play: a question to predict</h2>
+      <p class="predict">On a grid of squares, cells live or die following just two simple rules. Do you expect dull, repeating shapes, or surprises?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In one sentence</h2>
+      <p class="l1">A grid with two simple rules produces gliders, guns and patterns that are hard to predict.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In one minute</h2>
+      <p>The two rules are: an empty cell with exactly three live neighbours comes to life (birth); a live cell with two or three live neighbours survives. Every other cell is empty in the next step. John Conway devised this "Game of Life" in 1970, and Martin Gardner's magazine column made it famous. Later that year, Bill Gosper found the first "glider gun", a pattern that keeps producing gliders.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Go deeper</h2>
+      <p>Life is a cellular automaton: each cell looks only at its eight neighbours, yet moving, repeating and exploding structures appear. That makes it a very clear example of emergence. Some small patterns, called methuselahs, change for a very long time before settling, which makes them hard to predict without simply running them.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">How the game simplifies</h2>
+      <p>The game runs the real Life rules, known as B3/S23, but on a finite grid. Edges change what happens compared with Conway's endless grid. The game adds a cell-type layer that is not part of Conway's rules: crystal next to a birth turns into coloured life, and hostile "crystal" gliders sting. Crystallizers that rebuild walls, and the Orderer's core, are game inventions.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">A common misconception</h2>
+      <p>"Crystals and contagion are part of the Game of Life." They are not; they are a game rule. And: "A finite grid behaves like the infinite game." It doesn't always.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">What you do in the game</h2>
+      <p>Stand on a Seeder, choose one of the patterns you collected in earlier worlds (<kbd>Z</kbd>) and launch it (<kbd>X</kbd>); a preview shows where it will appear and travel. Gliders and spaceships travel, guns keep firing gliders, methuselahs grow in ways that are hard to foresee, and still "shields" turn hostile crystal into life. Walls of perfectly ordered blocks collapse in a chain when hit. If you have no patterns, Orso gives you a glider.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../assets/img/game/game-w8-en.webp" width="960" height="540" loading="lazy" decoding="async" alt="World 8 · The Orderer’s Realm. Goals listed at top left: Cross the crystal walls (0 of 3), Bring life into the Orderer’s core, Take the network to the Ring, Go through the Chain Ring. A tall column of pale square crystal blocks stands at the right, next to a white diamond-shaped robot. A faded dialogue banner at the top explains the rules of the Game of Life. A panel at bottom left reads generation 1 · B3/S23 · alive 120 · life versus order, on screen."></div>
+        <figcaption>Screenshot of the game: World 8, English version, captured on 7 December 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Play World 8</a></p>
+      <p class="muted">The Play page has the start button, the controls and the safety notes. In the game, press <em>Skip intro</em>, then choose <em>World 8</em> on the last page of the introduction; you don't need to finish the earlier worlds first. To come back here, use your browser's Back button.</p>
+      <p class="muted">For teachers: <a href="../../teachers/index.html#sheet">observation sheet</a> and <a href="../../teachers/index.html#objectives">proposed objectives</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Talk about it</h2>
+      <ol>
+        <li>Were Conway's two rules enough for everything you saw? Which things came from an extra game rule?</li>
+        <li>What does "emergence" mean to you now?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Try it away from the screen</h2>
+      <p>On squared paper, or a chessboard with buttons, draw a five-cell glider. Apply the two rules by hand for four generations. Where has the glider gone?</p>
+      <p>Check your hand-drawn generations with the <a href="#demo">demo below</a>: choose Glider and press Step.</p>
+      <p class="muted">Suggested activity, not tested with groups.</p>
+      <p><strong>Safety:</strong> No special precautions; with young children, use large buttons or coins rather than small items.</p>
+    </section>
+    <section class="level" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Try it: the Game of Life, step by step</h2>
+      <figure class="demo" data-demo="life" data-msg-result="Generation {g}: {n} live cells." data-msg-canvas="Game of Life grid, 24 by 24 squares. {state}" data-msg-seed="Random pattern no. {s}" data-msg-play="Run" data-msg-pause="Pause">
+        <figcaption>
+          <p class="demo-label">A simplified demo made for this website, not part of the game.</p>
+          <p>This 24 × 24 grid follows the two rules above (B3/S23). Choose a pattern, then press Step to apply the rules once, or Run to apply them again and again, at most twice per second.</p>
+        </figcaption>
+        <p class="demo-fallback" data-demo-fallback>This demo needs JavaScript. The text above explains the same idea.</p>
+        <div class="demo-ui" data-demo-ui hidden>
+          <div class="demo-controls">
+            <div class="demo-field">
+              <label for="life-pattern">Pattern</label>
+              <select id="life-pattern"><option value="glider">Glider</option><option value="blinker">Blinker</option><option value="block">Block</option><option value="random">Random</option></select>
+            </div>
+            <button type="button" class="button button--secondary" data-act="step">Step</button>
+            <button type="button" class="button" data-act="play">Run</button>
+            <button type="button" class="button button--secondary" data-act="reset">Reset</button>
+          </div>
+          <canvas id="life-canvas" width="384" height="384" role="img" aria-label="Game of Life grid, 24 by 24 squares."></canvas>
+          <ul class="demo-legend"><li><span class="swatch sw-live"></span>Live cell</li><li><span class="swatch sw-dead"></span>Empty cell</li></ul>
+          <p class="demo-seed" data-seed hidden></p>
+          <p class="demo-result" data-result aria-live="polite"></p>
+          <p class="muted">In this demo, whatever leaves one edge comes back on the opposite edge; the game's grid is finite and adds a crystal rule that is not part of Conway's Life.</p>
+        </div>
+      </figure>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-23">Gardner 1970</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="World pages">
+      <a href="../7-patterns/index.html" rel="prev"><span>Previous world</span>World 7 · Reaction–diffusion</a>
+      <a href="../index.html"><span>Worlds</span>All worlds</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">References</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibility</a></li>
+      </ul>
+    </nav>
+    <p><strong>Status:</strong> EMERGENZA v2.1 is a complete game. It has not yet been tested with players.</p>
+    <p><strong>Authors:</strong> Manlio De Domenico and Gabriel De Domenico.</p>
+    <p><strong>Licence:</strong> © 2026 Manlio De Domenico and Gabriel De Domenico. All rights reserved on the name, code and idea of EMERGENZA. The game and these materials are free to use, including in schools, for non-commercial purposes.</p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

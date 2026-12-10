@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Threshold · World 5 · EMERGENZA</title>
+<meta name="description" content="Why a few more trees can let a fire cross a whole forest: percolation and its threshold, how EMERGENZA&#x27;s forest works, and what real fires add.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="it" href="../../it/worlds/5-threshold/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/demo-percolation.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Main navigation" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Play</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><a href="../../science/index.html">Science</a></li>
+        <li><a href="../../teachers/index.html">Teachers</a></li>
+        <li><a href="../../families/index.html">Families</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../../it/worlds/5-threshold/index.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano" data-lang-switch>Italiano</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Worlds</a></li>
+        <li><span aria-current="page">World 5 · Threshold</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Threshold</h1>
+      <p class="world-line">World 5 · The Percolation Forest</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../assets/img/notebook/notebook-5.webp" width="720" height="405" decoding="async" alt="A grid of small round trees, some burning orange and some grey, stretches up to a tall wall of ice. A windsock and a density gauge hang above."></div>
+      <figcaption>In-game scene from the game's Scientist's Notebook.</figcaption>
+    </figure>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">On this page</h2>
+      <ul>
+        <li><a href="#predict">Before you play: a question to predict</a></li>
+        <li><a href="#level-1">In one sentence</a></li>
+        <li><a href="#level-2">In one minute</a></li>
+        <li><a href="#level-3">Go deeper</a></li>
+        <li><a href="#simplifies">How the game simplifies</a></li>
+        <li><a href="#misconception">A common misconception</a></li>
+        <li><a href="#in-game">What you do in the game</a></li>
+        <li><a href="#talk">Talk about it</a></li>
+        <li><a href="#unplugged">Try it away from the screen</a></li>
+        <li><a href="#demo">Try it: a forest on a grid</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Before you play: a question to predict</h2>
+      <p class="predict">If you add trees to a forest a few at a time, does the chance that a fire crosses it grow steadily, or can it jump suddenly? Will the same number of trees always give the same result?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In one sentence</h2>
+      <p class="l1">Add a few more trees and a fire that used to die out can suddenly cross the whole forest.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In one minute</h2>
+      <p>Imagine fire can only jump between neighbouring trees. Then the density of trees decides almost everything. Mathematicians call this percolation. On an idealised, endless square grid where fire jumps only up, down, left or right, there is a critical density of about 0.593, the percolation threshold. Below it, every fire eventually stops; above it, a fire can spread without end.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Go deeper</h2>
+      <p>Broadbent and Hammersley introduced percolation in 1957 to describe how something spreads through a random medium. The value 0.593 holds only for an infinitely large grid. On any real, finite grid, densities near the threshold sometimes let fire through and sometimes don't.</p>
+      <p>Real wildfire also depends on weather, terrain and the type of forest. In Yellowstone, for example, fire is a natural part of the ecosystem: the very hot, dry and windy summer of 1988 brought huge fires, and new forest grew back afterwards. How fire is best managed differs from one forest to another.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">How the game simplifies</h2>
+      <p>The game's grid is small, so near 0.593 the outcome is a matter of chance, not a sharp switch. The Lab's "20 forests" experiment shows this.</p>
+      <p>Wind, flying sparks and regrowth from ash to forest are game additions. The game suggests that a forest where nothing ever burns builds up fuel for a bigger fire. Real forests differ, and this site does not make that claim.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">A common misconception</h2>
+      <p>"Below 0.593 a fire never crosses; above it, it always does." That is only an idealised picture of an endless grid. On any real, finite grid, densities near 0.593 sometimes let the fire through and sometimes don't. Also: "Putting out fires is always bad." Fire's role differs between ecosystems.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">What you do in the game</h2>
+      <p>Stand on the green pad to plant trees or the brown pad to thin them. A gauge shows the density and an amber threshold line. Touch the torch to light the first column; fire passes only between trees that are up, down, left or right of each other. If it crosses the grove, the ice wall melts. If the forest is far too dense, nests burn too. Stop the Gardeners and Extinguishers first, melt three ice walls and get past the Topiarist. The Gardeners and Extinguishers are the Orderer's machines, not firefighters. In real life, fire prevention and firefighters save lives and forests; this world is about a grid model.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../assets/img/game/game-w5-en.webp" width="960" height="540" loading="lazy" decoding="async" alt="World 5 · The Percolation Forest. Goals listed at top left: Melt the ice walls (0 of 3), Stop the Topiarist, Bring the network to the Ring, Nests saved: 7 of 7, Go through the Chain Ring. At bottom left, the small yellow character stands among amber drops next to a pale striped creature. On the right, a grid of small trees stands below a density gauge with an amber threshold mark; a windsock beside it is labelled calm. A panel at bottom left reads p 0.32 · p_c 0.59 · largest cluster 11% · mean cluster 2.6."></div>
+        <figcaption>Screenshot of the game: World 5, English version, captured on 7 December 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Play World 5</a></p>
+      <p class="muted">The Play page has the start button, the controls and the safety notes. In the game, press <em>Skip intro</em>, then choose <em>World 5</em> on the last page of the introduction; you don't need to finish the earlier worlds first. To come back here, use your browser's Back button.</p>
+      <p class="muted">For teachers: <a href="../../teachers/index.html#sheet">observation sheet</a> and <a href="../../teachers/index.html#objectives">proposed objectives</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Talk about it</h2>
+      <ol>
+        <li>What changed when you added a few more trees?</li>
+        <li>Did the same density always give the same result?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Try it away from the screen</h2>
+      <p>On squared paper, draw a 10 × 10 square. For each box toss a coin: heads means tree, which gives a density of about 0.5. "Light" the left column and colour the fire as it passes between neighbouring trees (up, down, left, right). Does it reach the far side? Repeat with a die, counting 1–4 as a tree (about 0.67). Pool everyone's results: how often did the fire cross at each density?</p>
+      <p class="muted">Suggested activity, not tested with groups.</p>
+      <p><strong>Safety:</strong> Paper only. Never use real flames.</p>
+    </section>
+    <section class="level" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Try it: a forest on a grid</h2>
+      <figure class="demo" data-demo="percolation" data-decimal="." data-msg-grown="Density {d}: a new forest with {trees} trees. Light the fire to see how far it spreads." data-msg-crossed="Density {d}: the fire burned {pct}% of the trees and reached the right edge." data-msg-stopped="Density {d}: the fire burned {pct}% of the trees and did not reach the right edge." data-msg-batch="At density {d} the fire crossed in {n} of 20 forests. The grid shows the last of them." data-msg-canvas="Forest grid, 50 by 50 squares. {state}" data-msg-seed="Forest no. {s}" data-msg-seeds="Forests {a}–{b}">
+        <figcaption>
+          <p class="demo-label">A simplified demo made for this website, not part of the game.</p>
+          <p>Each square of this 50 × 50 grid is either a tree or empty ground. The fire starts in every tree of the left column and spreads only to trees directly up, down, left or right. Choose a density and light the fire.</p>
+        </figcaption>
+        <p class="demo-fallback" data-demo-fallback>This demo needs JavaScript. The text above explains the same idea.</p>
+        <div class="demo-ui" data-demo-ui hidden>
+          <div class="demo-controls">
+            <div class="demo-field">
+              <label for="perc-density">Tree density</label>
+              <input type="range" id="perc-density" min="0.30" max="0.80" step="0.01" value="0.55">
+              <output for="perc-density" id="perc-density-out">0.55</output>
+            </div>
+            <button type="button" class="button button--secondary" data-act="grow">Grow a new forest</button>
+            <button type="button" class="button" data-act="fire">Light the fire</button>
+            <button type="button" class="button button--secondary" data-act="batch">Run 20 forests</button>
+          </div>
+          <canvas id="perc-canvas" width="400" height="400" role="img" aria-label="Forest grid, 50 by 50 squares."></canvas>
+          <ul class="demo-legend"><li><span class="swatch sw-tree"></span>Tree</li><li><span class="swatch sw-burnt"></span>Burnt tree</li><li><span class="swatch sw-empty"></span>Empty ground</li></ul>
+          <p class="demo-seed" data-seed></p>
+          <p class="demo-result" data-result aria-live="polite"></p>
+          <p class="muted">On a small grid, results near 0.593 vary. Move the slider slowly: the same forest gains or loses trees.</p>
+        </div>
+      </figure>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-11">Broadbent &amp; Hammersley 1957</a></li>
+        <li><a href="../../references/index.html#ref-27">Newman &amp; Ziff 2000</a></li>
+        <li><a href="../../references/index.html#web-1">US National Park Service (Yellowstone)</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="World pages">
+      <a href="../4-sync/index.html" rel="prev"><span>Previous world</span>World 4 · Synchronisation</a>
+      <a href="../index.html"><span>Worlds</span>All worlds</a>
+      <a href="../6-criticality/index.html" rel="next"><span>Next world</span>World 6 · Criticality</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">References</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibility</a></li>
+      </ul>
+    </nav>
+    <p><strong>Status:</strong> EMERGENZA v2.1 is a complete game. It has not yet been tested with players.</p>
+    <p><strong>Authors:</strong> Manlio De Domenico and Gabriel De Domenico.</p>
+    <p><strong>Licence:</strong> © 2026 Manlio De Domenico and Gabriel De Domenico. All rights reserved on the name, code and idea of EMERGENZA. The game and these materials are free to use, including in schools, for non-commercial purposes.</p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Soglia · Mondo 5 · EMERGENZA</title>
+<meta name="description" content="Perché pochi alberi in più possono far attraversare a un fuoco un intero bosco: la percolazione e la sua soglia, il bosco di EMERGENZA e cosa aggiungono gli incendi veri.">
+<link rel="alternate" hreflang="en" href="../../../worlds/5-threshold/index.html">
+<link rel="alternate" hreflang="it" href="index.html">
+<link rel="alternate" hreflang="x-default" href="../../../worlds/5-threshold/index.html">
+<link rel="stylesheet" href="../../../assets/css/site.css">
+<script src="../../../assets/js/site.js" defer></script>
+<script src="../../../assets/js/demo-percolation.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto principale</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Navigazione principale" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../../play/index.html">Gioca</a></li>
+        <li><a href="../index.html">Mondi</a></li>
+        <li><a href="../../science/index.html">Scienza</a></li>
+        <li><a href="../../teachers/index.html">Docenti</a></li>
+        <li><a href="../../families/index.html">Famiglie</a></li>
+        <li><a href="../../about/index.html">Progetto</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Lingua">
+      <a href="../../../worlds/5-threshold/index.html" hreflang="en" lang="en" aria-label="Read this page in English" data-lang-switch>English</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Percorso">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../index.html">Mondi</a></li>
+        <li><span aria-current="page">Mondo 5 · Soglia</span></li>
+      </ol>
+    </nav>
+    <div class="page-head page-head--world">
+      <h1>Soglia</h1>
+      <p class="world-line">Mondo 5 · Il Bosco della Percolazione</p>
+    </div>
+    <figure class="plate world-plate">
+      <div class="plate-frame"><img src="../../../assets/img/notebook/notebook-5.webp" width="720" height="405" decoding="async" alt="Una griglia di piccoli alberi tondi, alcuni in fiamme arancioni e altri grigi, arriva fino a un alto muro di ghiaccio. In alto una manica a vento e un indicatore di densità."></div>
+      <figcaption>Scena del gioco, dal Quaderno dello scienziato.</figcaption>
+    </figure>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">In questa pagina</h2>
+      <ul>
+        <li><a href="#predict">Prima di giocare: prova a prevedere</a></li>
+        <li><a href="#level-1">In una frase</a></li>
+        <li><a href="#level-2">In un minuto</a></li>
+        <li><a href="#level-3">Per saperne di più</a></li>
+        <li><a href="#simplifies">Come semplifica il gioco</a></li>
+        <li><a href="#misconception">Un'idea sbagliata diffusa</a></li>
+        <li><a href="#in-game">Che cosa fai nel gioco</a></li>
+        <li><a href="#talk">Parliamone</a></li>
+        <li><a href="#unplugged">Prova lontano dallo schermo</a></li>
+        <li><a href="#demo">Prova: un bosco su una griglia</a></li>
+        <li><a href="#sources">Fonti</a></li>
+      </ul>
+    </nav>
+    <section class="level" id="predict" aria-labelledby="predict-title">
+      <h2 id="predict-title">Prima di giocare: prova a prevedere</h2>
+      <p class="predict">Se aggiungi alberi a un bosco pochi alla volta, la probabilità che un fuoco lo attraversi cresce piano piano o può fare un salto improvviso? Lo stesso numero di alberi darà sempre lo stesso risultato?</p>
+    </section>
+    <section class="level" id="level-1" aria-labelledby="level-1-title">
+      <h2 id="level-1-title">In una frase</h2>
+      <p class="l1">Aggiungi pochi alberi e un fuoco che prima si spegneva può all'improvviso attraversare tutto il bosco.</p>
+    </section>
+    <section class="level" id="level-2" aria-labelledby="level-2-title">
+      <h2 id="level-2-title">In un minuto</h2>
+      <p>Immagina che il fuoco possa saltare solo tra alberi vicini. Allora è la densità degli alberi a decidere quasi tutto. I matematici lo chiamano percolazione. Su una griglia quadrata ideale e infinita, dove il fuoco salta solo in su, in giù, a destra o a sinistra, c'è una densità critica di circa 0,593: la soglia di percolazione. Sotto, ogni incendio prima o poi si ferma; sopra, un incendio può propagarsi senza fine.</p>
+    </section>
+    <section class="level" id="level-3" aria-labelledby="level-3-title">
+      <h2 id="level-3-title">Per saperne di più</h2>
+      <p>Broadbent e Hammersley hanno introdotto la percolazione nel 1957, per descrivere come qualcosa si diffonde in un mezzo casuale. Il valore 0,593 vale solo per una griglia infinita. Su una griglia reale e finita, vicino alla soglia il fuoco a volte passa e a volte no.</p>
+      <p>Gli incendi veri dipendono anche dal tempo atmosferico, dal terreno e dal tipo di bosco. A Yellowstone, per esempio, il fuoco è una parte naturale dell'ecosistema: l'estate del 1988, molto calda, secca e ventosa, portò incendi enormi, e poi il bosco è ricresciuto. Il modo migliore di gestire il fuoco cambia da bosco a bosco.</p>
+    </section>
+    <section class="level" id="simplifies" aria-labelledby="simplifies-title">
+      <h2 id="simplifies-title">Come semplifica il gioco</h2>
+      <p>La griglia del gioco è piccola, quindi vicino a 0,593 il risultato dipende dal caso: non c'è un interruttore netto. Lo mostra l'esperimento «20 boschi» del Laboratorio.</p>
+      <p>Il vento, le faville e la ricrescita dalla cenere al bosco sono aggiunte del gioco. Il gioco suggerisce che un bosco dove non brucia mai niente accumuli combustibile per un incendio più grande. I boschi veri sono diversi tra loro, e questo sito non fa questa affermazione.</p>
+    </section>
+    <section class="level" id="misconception" aria-labelledby="misconception-title">
+      <h2 id="misconception-title">Un'idea sbagliata diffusa</h2>
+      <p>«Sotto 0,593 il fuoco non passa mai, sopra passa sempre.» È solo un'immagine ideale di una griglia infinita. Su una griglia reale e finita, vicino a 0,593 il fuoco a volte passa e a volte no. E: «Spegnere gli incendi è sempre sbagliato.» Il ruolo del fuoco cambia da ecosistema a ecosistema.</p>
+    </section>
+    <section class="level" id="in-game" aria-labelledby="in-game-title">
+      <h2 id="in-game-title">Che cosa fai nel gioco</h2>
+      <p>Stai sulla pedana verde per piantare alberi, su quella marrone per diradarli. Un indicatore mostra la densità e una linea ambra per la soglia. Tocca la torcia per accendere la prima colonna; il fuoco passa solo tra alberi vicini in su, in giù, a destra o a sinistra. Se attraversa la radura, il muro di ghiaccio si scioglie. Se il bosco è troppo fitto, bruciano anche i nidi. Ferma prima Giardinieri e Spegnitori, sciogli tre muri di ghiaccio e supera il Topiarista. Giardinieri e Spegnitori sono macchine dell'Ordinatore, non vigili del fuoco. Nella realtà la prevenzione degli incendi e i vigili del fuoco salvano vite e boschi; questo mondo parla di un modello a griglia.</p>
+      <figure class="plate world-plate">
+        <div class="plate-frame"><img src="../../../assets/img/game/game-w5-it.webp" width="960" height="540" loading="lazy" decoding="async" alt="Mondo 5 · Il Bosco della Percolazione. In alto a sinistra gli obiettivi: Sciogli i muri di ghiaccio (0 su 3), Ferma il Topiarista, Porta la rete fino all’Anello, Nidi salvati: 7 su 7, Entra nell’Anello della Catena. In basso a sinistra, il piccolo personaggio giallo sta tra gocce color ambra accanto a una creatura chiara a strisce. A destra, una griglia di piccoli alberi sotto un indicatore di densità con un segno ambra per la soglia; accanto, una manica a vento con la scritta «calma». Un pannello in basso a sinistra indica p 0.36 · p_c 0.59 · cluster max 23% · cluster medio 6.4."></div>
+        <figcaption>Schermata del gioco: Mondo 5, versione italiana, acquisita il 7 dicembre 2026 in Chrome.</figcaption>
+      </figure>
+    </section>
+    <div class="world-cta">
+      <p><a class="button" href="../../play/index.html">Gioca il Mondo 5</a></p>
+      <p class="muted">Nella pagina Gioca trovi il pulsante per avviare il gioco, i comandi e gli avvisi di sicurezza. Nel gioco premi <em>Salta l'introduzione</em>, poi scegli <em>Mondo 5</em> nell'ultima pagina dell'introduzione: non serve aver finito i mondi precedenti. Per tornare qui usa il pulsante Indietro del browser.</p>
+      <p class="muted">Per i docenti: <a href="../../teachers/index.html#sheet">scheda di osservazione</a> e <a href="../../teachers/index.html#objectives">obiettivi proposti</a>.</p>
+    </div>
+    <section class="level" id="talk" aria-labelledby="talk-title">
+      <h2 id="talk-title">Parliamone</h2>
+      <ol>
+        <li>Che cosa è cambiato quando hai aggiunto qualche albero?</li>
+        <li>La stessa densità ha dato sempre lo stesso risultato?</li>
+      </ol>
+    </section>
+    <section class="level" id="unplugged" aria-labelledby="unplugged-title">
+      <h2 id="unplugged-title">Prova lontano dallo schermo</h2>
+      <p>Su carta a quadretti disegna un quadrato 10 × 10. Per ogni casella lancia una moneta: testa vuol dire albero, cioè una densità di circa 0,5. «Accendi» la colonna di sinistra e colora il fuoco che passa tra alberi vicini (su, giù, destra, sinistra). Arriva dall'altra parte? Ripeti con un dado, contando 1–4 come albero (circa 0,67). Mettete insieme i risultati di tutti: quante volte il fuoco è passato a ogni densità?</p>
+      <p class="muted">Attività suggerita, non ancora sperimentata con gruppi.</p>
+      <p><strong>Sicurezza:</strong> Solo carta. Mai usare fiamme vere.</p>
+    </section>
+    <section class="level" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Prova: un bosco su una griglia</h2>
+      <figure class="demo" data-demo="percolation" data-decimal="," data-msg-grown="Densità {d}: un nuovo bosco con {trees} alberi. Accendi il fuoco per vedere fin dove arriva." data-msg-crossed="Densità {d}: il fuoco ha bruciato il {pct}% degli alberi e ha raggiunto il bordo destro." data-msg-stopped="Densità {d}: il fuoco ha bruciato il {pct}% degli alberi e non ha raggiunto il bordo destro." data-msg-batch="Con densità {d} il fuoco ha attraversato {n} boschi su 20. La griglia mostra l'ultimo." data-msg-canvas="Griglia del bosco, 50 per 50 caselle. {state}" data-msg-seed="Bosco n. {s}" data-msg-seeds="Boschi {a}–{b}">
+        <figcaption>
+          <p class="demo-label">Una demo semplificata realizzata per questo sito: non fa parte del gioco.</p>
+          <p>Ogni casella di questa griglia 50 × 50 è un albero oppure terreno vuoto. Il fuoco parte da tutti gli alberi della colonna di sinistra e passa solo agli alberi subito sopra, sotto, a destra o a sinistra. Scegli una densità e accendi il fuoco.</p>
+        </figcaption>
+        <p class="demo-fallback" data-demo-fallback>Questa demo richiede JavaScript. Il testo qui sopra spiega la stessa idea.</p>
+        <div class="demo-ui" data-demo-ui hidden>
+          <div class="demo-controls">
+            <div class="demo-field">
+              <label for="perc-density">Densità degli alberi</label>
+              <input type="range" id="perc-density" min="0.30" max="0.80" step="0.01" value="0.55">
+              <output for="perc-density" id="perc-density-out">0,55</output>
+            </div>
+            <button type="button" class="button button--secondary" data-act="grow">Fai crescere un nuovo bosco</button>
+            <button type="button" class="button" data-act="fire">Accendi il fuoco</button>
+            <button type="button" class="button button--secondary" data-act="batch">Prova 20 boschi</button>
+          </div>
+          <canvas id="perc-canvas" width="400" height="400" role="img" aria-label="Griglia del bosco, 50 per 50 caselle."></canvas>
+          <ul class="demo-legend"><li><span class="swatch sw-tree"></span>Albero</li><li><span class="swatch sw-burnt"></span>Albero bruciato</li><li><span class="swatch sw-empty"></span>Terreno vuoto</li></ul>
+          <p class="demo-seed" data-seed></p>
+          <p class="demo-result" data-result aria-live="polite"></p>
+          <p class="muted">Su una griglia piccola, vicino a 0,593 i risultati cambiano da una prova all'altra. Muovi il cursore piano: lo stesso bosco guadagna o perde alberi.</p>
+        </div>
+      </figure>
+    </section>
+    <section class="level" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Fonti</h2>
+      <ul class="source-list">
+        <li><a href="../../references/index.html#ref-11">Broadbent &amp; Hammersley 1957</a></li>
+        <li><a href="../../references/index.html#ref-27">Newman &amp; Ziff 2000</a></li>
+        <li><a href="../../references/index.html#web-1">US National Park Service (Yellowstone)</a></li>
+      </ul>
+    </section>
+    <nav class="pager" aria-label="Pagine dei mondi">
+      <a href="../4-sync/index.html" rel="prev"><span>Mondo precedente</span>Mondo 4 · Sincronizzazione</a>
+      <a href="../index.html"><span>Mondi</span>Tutti i mondi</a>
+      <a href="../6-criticality/index.html" rel="next"><span>Mondo successivo</span>Mondo 6 · Criticità</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Piè di pagina">
+      <ul class="footer-list">
+        <li><a href="../../references/index.html">Bibliografia</a></li>
+        <li><a href="../../privacy/index.html">Privacy</a></li>
+        <li><a href="../../accessibility/index.html">Accessibilità</a></li>
+      </ul>
+    </nav>
+    <p><strong>Stato:</strong> EMERGENZA v2.1 è un gioco completo, non ancora provato con giocatori.</p>
+    <p><strong>Autori:</strong> Manlio De Domenico e Gabriel De Domenico.</p>
+    <p><strong>Licenza:</strong> © 2026 Manlio De Domenico e Gabriel De Domenico. Tutti i diritti riservati su nome, codice e idea di EMERGENZA. Il gioco e questi materiali sono liberi da usare, anche a scuola, per scopi non commerciali.</p>
+    <p>Questo sito non usa cookie né strumenti di statistica o di tracciamento.</p>
+  </div>
+</footer>
+</body>
+</html>

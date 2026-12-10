@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Accessibilità · EMERGENZA</title>
+<meta name="description" content="L&#x27;obiettivo di accessibilità del sito e i limiti noti del gioco, tra cui luci lampeggianti e lettori di schermo.">
+<link rel="alternate" hreflang="en" href="../../accessibility/index.html">
+<link rel="alternate" hreflang="it" href="index.html">
+<link rel="alternate" hreflang="x-default" href="../../accessibility/index.html">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto principale</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="../index.html">EMERGENZA</a>
+    <nav class="site-nav" aria-label="Navigazione principale" data-nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list" hidden>Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="../play/index.html">Gioca</a></li>
+        <li><a href="../worlds/index.html">Mondi</a></li>
+        <li><a href="../science/index.html">Scienza</a></li>
+        <li><a href="../teachers/index.html">Docenti</a></li>
+        <li><a href="../families/index.html">Famiglie</a></li>
+        <li><a href="../about/index.html">Progetto</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Lingua">
+      <a href="../../accessibility/index.html" hreflang="en" lang="en" aria-label="Read this page in English" data-lang-switch>English</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+    <div class="page-head">
+      <h1>Accessibilità</h1>
+    </div>
+    <section class="section" id="website" aria-labelledby="website-title">
+      <h2 id="website-title">Questo sito</h2>
+      <p>Puntiamo al livello AA delle WCAG 2.2. È un obiettivo, non una dichiarazione di conformità: il sito non è ancora stato valutato in modo indipendente.</p>
+    </section>
+    <section class="section" id="checked" aria-labelledby="checked-title">
+      <h2 id="checked-title">Che cosa è stato verificato, e quando</h2>
+      <p>Il 7 dicembre 2026 il sito è stato controllato leggendo il codice rispetto ai criteri delle WCAG 2.2 e caricando le pagine in Google Chrome in modalità headless (senza finestra). Non sono stati usati lettori di schermo né telefoni o tablet reali, e il sito non è ancora stato provato da persone con disabilità.</p>
+    </section>
+    <section class="section" id="website-limits" aria-labelledby="website-limits-title">
+      <h2 id="website-limits-title">Questo sito: limiti noti</h2>
+      <ul>
+        <li>Le due demo (Mondo 5 e Mondo 8) sono simulazioni visive disegnate su un canvas. Ogni risultato è dato anche come breve testo, ma la griglia non si può esplorare casella per casella con un lettore di schermo.</li>
+        <li>Nella demo del Mondo 5 gli alberi bruciati e quelli intatti si distinguono solo per il colore.</li>
+        <li>Il sito non è ancora stato provato con lettori di schermo, con forti ingrandimenti o con le modalità a colori forzati.</li>
+      </ul>
+    </section>
+    <section class="section" id="game-helps" aria-labelledby="game-helps-title">
+      <h2 id="game-helps-title">Il gioco: cosa aiuta</h2>
+      <p>I mondi si possono giocare da tastiera o con il touch (vedi i limiti qui sotto); la maggior parte dei pulsanti dell'interfaccia ha un'etichetta di testo; c'è la modalità Esploratore, più facile; le regole (<kbd>H</kbd>) sono sempre disponibili; il suono si può spegnere; i dialoghi compaiono in un banner in alto.</p>
+    </section>
+    <section class="section" id="game-limits" aria-labelledby="game-limits-title">
+      <h2 id="game-limits-title">Il gioco: limiti noti</h2>
+      <ul>
+        <li>L'area di gioco è un canvas: per chi usa un lettore di schermo non c'è un equivalente testuale.</li>
+        <li>I tasti non si possono rimappare.</li>
+        <li>Molte informazioni sono testo da leggere, senza voce.</li>
+        <li>Nel Laboratorio, disegnare le celle richiede un puntatore o il tocco; galleria e pulsanti funzionano da tastiera.</li>
+        <li>Gli effetti luminosi lampeggianti, soprattutto nei Mondi 4 e 8, non sono stati valutati formalmente per la fotosensibilità.</li>
+        <li>La riduzione del movimento è parziale: se il sistema la richiede, alcune scosse e alcuni lampi sono attenuati, altri no (per esempio un impulso di luce a tutto schermo nel Mondo 4 e la scossa delle grandi frane nel Mondo 6). L'impostazione viene letta solo all'avvio del gioco.</li>
+        <li>Alcune informazioni si basano soprattutto sul colore (per esempio il cristallo ostile, azzurro bordato di rosso).</li>
+        <li>Per giocare servono riflessi pronti e tempismo preciso, per esempio per saltare e schivare. La modalità Esploratore aiuta (più vite, nemici più lenti) ma non elimina questa difficoltà.</li>
+        <li>Il telefono va tenuto in orizzontale.</li>
+        <li>Il gioco non è stato verificato rispetto alle WCAG né provato con lettori di schermo.</li>
+      </ul>
+    </section>
+    <section class="section" id="report" aria-labelledby="report-title">
+      <h2 id="report-title">Segnalare un problema</h2>
+      <p>Contatti: Manlio De Domenico, <a href="mailto:manlio.dedomenico@unipd.it">manlio.dedomenico@unipd.it</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Piè di pagina">
+      <ul class="footer-list">
+        <li><a href="../references/index.html">Bibliografia</a></li>
+        <li><a href="../privacy/index.html">Privacy</a></li>
+        <li><a href="index.html" aria-current="page">Accessibilità</a></li>
+      </ul>
+    </nav>
+    <p><strong>Stato:</strong> EMERGENZA v2.1 è un gioco completo, non ancora provato con giocatori.</p>
+    <p><strong>Autori:</strong> Manlio De Domenico e Gabriel De Domenico.</p>
+    <p><strong>Licenza:</strong> © 2026 Manlio De Domenico e Gabriel De Domenico. Tutti i diritti riservati su nome, codice e idea di EMERGENZA. Il gioco e questi materiali sono liberi da usare, anche a scuola, per scopi non commerciali.</p>
+    <p>Questo sito non usa cookie né strumenti di statistica o di tracciamento.</p>
+  </div>
+</footer>
+</body>
+</html>
